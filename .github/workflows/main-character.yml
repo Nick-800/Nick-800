@@ -1,0 +1,37 @@
+# Draws your README again every day. https://github.com/Arjeeah/main-character
+name: Main character
+
+on:
+  schedule:
+    # Every day at 12:16 UTC.
+    - cron: '16 12 * * *'
+  # A button on the Actions page.
+  workflow_dispatch:
+  push:
+    paths:
+      - main-character/config.json
+      - main-character/draw.mjs
+      - .github/workflows/main-character.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: main-character
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Draw the pictures
+        run: node main-character/draw.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save them if something changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet || { git commit -m 'Draw a new day' && git push; }

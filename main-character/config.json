@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "login": "Nick-800",
+  "type": "comic",
+  "hero": "own",
+  "own": {
+    "name": "NICK-800",
+    "ar": "نيك-800",
+    "role": "Full-stack developer",
+    "line": "I debug with coffee and deploy with confidence.",
+    "by": "Nick-800",
+    "layers": [
+      {
+        "name": "Prompt",
+        "shapes": [
+          {
+            "d": "M-40 -30L0 0 -40 30",
+            "color": "glow",
+            "style": "light",
+            "line": 1
+          },
+          {
+            "d": "M10 32L50 32",
+            "color": "glow",
+            "style": "light",
+            "line": 1
+          }
+        ],
+        "on": "body",
+        "both": false,
+        "move": "still",
+        "x": 0,
+        "y": 222,
+        "size": 62,
+        "turn": 0,
+        "grow": false
+      }
+    ]
+  },
+  "palette": "midnight",
+  "colors": {
+    "bg": "#1b1440",
+    "hot": "#12c94a",
+    "sun": "#ffd84a",
+    "cool": "#0e9fc9",
+    "pop": "#7c3aed",
+    "dark": "#0d1117",
+    "leaf": "#00d4ff",
+    "pink": "#a855f7"
+  },
+  "lang": "en",
+  "motion": "full",
+  "name": "Sohaib Kamash",
+  "tagline": "",
+  "emblem": ">_",
+  "look": {
+    "who": "robot",
+    "skin": "#2a3140",
+    "headsize": "100",
+    "headwide": "100",
+    "tilt": "0",
+    "shoulders": "100",
+    "face": "oval",
+    "jaw": "0",
+    "chin": "0",
+    "ears": "normal",
+    "earsize": "100",
+    "nose": "none",
+    "nosesize": "100",
+    "nosey": "0",
+    "marks": "none",
+    "eyes": "pixel",
+    "eye": "#00ff41",
+    "eyesize": "100",
+    "eyegap": "0",
+    "eyey": "0",
+    "eyetilt": "0",
+    "lashes": "none",
+    "brows": "none",
+    "browy": "0",
+    "browtilt": "0",
+    "browfat": "100",
+    "glasses": "none",
+    "mouth": "smirk",
+    "mouthw": "100",
+    "mouthy": "0",
+    "beard": "none",
+    "mask": "none",
+    "hair": "none",
+    "back": "own",
+    "hairc": "#3b2117",
+    "tips": "#3b2117",
+    "hairsize": "100",
+    "hat": "phones",
+    "hatc": "#a855f7",
+    "outfit": "hoodie",
+    "suit": "#1b2030",
+    "armor": "#a855f7",
+    "metal": "#434754",
+    "pattern": "plain",
+    "neck": "none",
+    "cloth": "#00ff41",
+    "badge": "none",
+    "arms": "down",
+    "hands": "bare",
+    "hold": "mug",
+    "behind": "none",
+    "sign": "none",
+    "glow": "#00ff41",
+    "effect": "code",
+    "friend": "fennec",
+    "friendc": "#e8b46a",
+    "light": "both",
+    "lighta": "#a855f7",
+    "lightb": "#00ff41",
+    "line": "100"
+  },
+  "panels": [
+    {
+      "id": "cover",
+      "kind": "cover",
+      "note": "Status: online. Mood: caffeinated.",
+      "burst": "Certified conflicter",
+      "scene": "rain"
+    },
+    {
+      "id": "story",
+      "kind": "story",
+      "lines": [
+        "I am Nick-800: full-stack developer, mobile engineer, code architect, problem solver.",
+        "Meanwhile, in Libya, building from anywhere: production-grade web and mobile apps.",
+        "I debug with coffee and deploy with confidence!"
+      ]
+    },
+    {
+      "id": "powers",
+      "kind": "powers"
+    },
+    {
+      "id": "gear",
+      "kind": "gear",
+      "title": "Code gadgets",
+      "tools": [
+        "php",
+        "javascript",
+        "typescript",
+        "dart",
+        "python",
+        "html5",
+        "css",
+        "laravel",
+        "react",
+        "nextdotjs",
+        "flutter",
+        "nodedotjs",
+        "express",
+        "vite"
+      ]
+    },
+    {
+      "id": "gear-2",
+      "kind": "gear",
+      "title": "Utility belt",
+      "tools": [
+        "mysql",
+        "postgresql",
+        "mongodb",
+        "redis",
+        "docker",
+        "git",
+        "linux",
+        "githubactions",
+        "figma",
+        "postman",
+        "androidstudio",
+        "VS Code",
+        "REST APIs"
+      ]
+    },
+    {
+      "id": "year",
+      "kind": "year",
+      "note": "Building the future, one commit at a time. Every building is a week, every lit floor is a day of work."
+    },
+    {
+      "id": "score",
+      "kind": "score",
+      "scores": [
+        "total",
+        "streak",
+        "longest"
+      ]
+    },
+    {
+      "id": "score-2",
+      "kind": "score",
+      "scores": [
+        "best",
+        "stars",
+        "followers"
+      ]
+    },
+    {
+      "id": "words",
+      "kind": "words",
+      "text": "<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%3Fuser%3DNick-800%26type%3Djson&query=%24.totalContributions&label=all-time%20contributions&color=a855f7&style=for-the-badge&labelColor=0f1738\" alt=\"All-time contributions\">\n  <img src=\"https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3ANick-800&query=%24.total_count&label=public%20commits&color=00d4ff&style=for-the-badge&labelColor=0f1738\" alt=\"Public commits\">\n  <img src=\"https://img.shields.io/github/issues-search?query=author%3ANick-800%20type%3Apr&label=pull%20requests&color=00ff41&style=for-the-badge&labelColor=0f1738\" alt=\"Public pull requests\">\n  <img src=\"https://img.shields.io/github/issues-search?query=author%3ANick-800%20type%3Aissue&label=issues&color=ffd84a&style=for-the-badge&labelColor=0f1738\" alt=\"Public issues\">\n  <img src=\"https://komarev.com/ghpvc/?username=Nick-800&style=for-the-badge&color=ff3d57&label=PROFILE+VIEWS\" alt=\"Profile views\">\n</p>"
+    },
+    {
+      "id": "projects",
+      "kind": "projects",
+      "projects": [
+        {
+          "name": "burrow",
+          "text": "Self-hosted tunnels with a live request inspector in your terminal.",
+          "url": "https://github.com/Nick-800/burrow",
+          "tag": "Go",
+          "icon": "go"
+        },
+        {
+          "name": "agycon",
+          "text": "Fast, interactive launcher and manager for Antigravity conversations.",
+          "url": "https://github.com/Nick-800/agycon",
+          "tag": "Rust",
+          "icon": "rust"
+        },
+        {
+          "name": "ssher",
+          "text": "Save, tag and launch your SSH servers from the terminal.",
+          "url": "https://github.com/Nick-800/ssher",
+          "tag": "Rust",
+          "icon": "rust"
+        },
+        {
+          "name": "sqlite-editor",
+          "text": "Terminal SQLite viewer and editor, built with Ratatui.",
+          "url": "https://github.com/Nick-800/sqlite-editor",
+          "tag": "Rust",
+          "icon": "rust"
+        },
+        {
+          "name": "mdeader",
+          "text": "Standalone, fast and customizable native Markdown reader.",
+          "url": "https://github.com/Nick-800/mdeader",
+          "tag": "Rust",
+          "icon": "rust"
+        },
+        {
+          "name": "agy-usage-indicator",
+          "text": "GNOME Shell extension that shows model quotas in the top bar.",
+          "url": "https://github.com/Nick-800/agy-usage-indicator",
+          "tag": "JavaScript",
+          "icon": "javascript"
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "kind": "links",
+      "links": [
+        {
+          "icon": "gmail",
+          "label": "sohaibkmsh@gmail.com",
+          "url": "mailto:sohaibkmsh@gmail.com"
+        },
+        {
+          "icon": "github",
+          "label": "github.com/Nick-800",
+          "url": "https://github.com/Nick-800"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "note": "\"Talk is cheap. Show me the code.\" - Linus Torvalds"
+    }
+  ]
+}
