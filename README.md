@@ -2,13 +2,13 @@
 <!-- Made with https://github.com/Arjeeah/main-character from the settings in main-character/config.json. Write your own text above the start line or below the end line. -->
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="main-character/cover-phone.svg"><img src="main-character/cover.svg" width="100%" alt="Sohaib Kamash. NICK-800. 6,174 contributions. Status: online. Mood: caffeinated. Merge conflicter."></picture>
+  <picture><source media="(max-width: 600px)" srcset="main-character/cover-phone.svg"><img src="main-character/cover.svg" width="100%" alt="Sohaib Kamash. NICK-800. 6,201 contributions. Status: online. Mood: caffeinated. Merge conflicter."></picture>
   <picture><source media="(max-width: 600px)" srcset="main-character/story-phone.svg"><img src="main-character/story.svg" width="100%" alt="I am Nick-800: full-stack developer, mobile engineer, code architect, problem solver. Meanwhile, in Libya, building from anywhere: production-grade web and mobile apps. I debug with coffee and deploy with confidence!"></picture>
   <picture><source media="(max-width: 600px)" srcset="main-character/powers-phone.svg"><img src="main-character/powers.svg" width="100%" alt="Powers: Rust 58%, TypeScript 19%, Go 15%, JavaScript 6%"></picture>
   <picture><source media="(max-width: 600px)" srcset="main-character/gear-phone.svg"><img src="main-character/gear.svg" width="100%" alt="Code gadgets: PHP, JavaScript, TypeScript, Dart, Python, HTML5, CSS, Laravel, React, Next.js, Flutter, Node.js, Express, Vite"></picture>
   <picture><source media="(max-width: 600px)" srcset="main-character/gear-2-phone.svg"><img src="main-character/gear-2.svg" width="100%" alt="Utility belt: MySQL, PostgreSQL, MongoDB, Redis, Docker, Git, Linux, GitHub Actions, Figma, Postman, Android Studio, VS Code, REST APIs"></picture>
   <picture><source media="(max-width: 600px)" srcset="main-character/year-phone.svg"><img src="main-character/year.svg" width="100%" alt="The city never sleeps. Building the future, one commit at a time. Every building is a week, every lit floor is a day of work."></picture>
-  <picture><source media="(max-width: 600px)" srcset="main-character/score-phone.svg"><img src="main-character/score.svg" width="100%" alt="6,174 contributions this year, 87 days without a break, 87 days: my record"></picture>
+  <picture><source media="(max-width: 600px)" srcset="main-character/score-phone.svg"><img src="main-character/score.svg" width="100%" alt="6,201 contributions this year, 88 days without a break, 88 days: my record"></picture>
   <picture><source media="(max-width: 600px)" srcset="main-character/score-2-phone.svg"><img src="main-character/score-2.svg" width="100%" alt="97 in one day, 6 stars, 24 followers"></picture>
 </p>
 
